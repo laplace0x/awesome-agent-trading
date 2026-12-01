@@ -133,6 +133,7 @@ Model Context Protocol servers that provide trading capabilities to AI agents.
 | [Injective MCP Server](https://github.com/InjectiveLabs/mcp-server) | Official Injective server for market and account data, spot and perpetuals trading, transfers, bridging, and EVM calls | MCP |
 | [deBridge Agent Skills](https://github.com/debridge-finance/debridge-skills) | Official cross-chain bridge, swap, transfer, preflight, execution, and monitoring tools | Skills / MCP |
 | [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) | Author-maintained, read-only funding, bank and indicative BTC liquidity research; [persistent sessions and source-status streaming](https://beepboop2025.github.io/financial-evidence-skills/agents/low-latency.md); free anonymous public reads; [MIT](https://github.com/beepboop2025/financial-evidence-skills/blob/main/LICENSE) software, underlying data rights vary; no live quotes or execution | MCP / SDK |
+| [Vike Data](https://github.com/vike-io/vike-data-cli) | Hyperliquid cohort positioning, liquidation levels, top traders and wallet profiles; Polymarket markets, traders and L2 order-book archive; labelled Ethereum/BNB wallets. Hosted server, no order execution; free without signup (50 requests/day); CLI and 52 skills [MIT](https://github.com/vike-io/vike-data-cli/blob/main/LICENSE) | MCP / Skills / CLI |
 
 <a id="openclaw-trading-skills"></a>
 
