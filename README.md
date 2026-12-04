@@ -231,6 +231,7 @@ Data sources and APIs for market analysis by agents.
 | [Hyperliquid API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api) | Perps data, order book, funding, OI, user state | Yes (free) | REST + WebSocket |
 | [Hydromancer](https://hydromancer.xyz) | Hyperliquid fills, positions for many wallets, liquidations, L2/L4 order books, historical archive | No (paid plans from $300/mo; Reservoir historical archive is free) | REST + WebSocket |
 | [DeFiLlama](https://defillama.com) | TVL, protocol revenue, yields | Yes (free) | REST |
+| [DexPaprika](https://docs.dexpaprika.com/introduction) | DEX pools, swaps, token prices and OHLCV on 35 chains | Yes (paid plans for real-time data) | REST + SSE + MCP |
 | [Glassnode](https://glassnode.com) | On-chain metrics (MVRV, SOPR) | Limited free | REST |
 | [Dune Analytics](https://dune.com) | Custom on-chain queries | Yes | SQL API |
 | [Arkham Intelligence](https://arkham.io) | Wallet tracking, entity labeling | Limited | REST |
