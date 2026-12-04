@@ -227,6 +227,7 @@ Data sources and APIs for market analysis by agents.
 | Source | Data Type | Free Tier | API |
 |--------|-----------|-----------|-----|
 | [CoinGecko](https://coingecko.com/api) | Prices, market cap, volume | Yes (30 calls/min) | REST |
+| [CoinPaprika](https://docs.coinpaprika.com/) | Prices, tickers, exchanges, OHLCV history for 12,000+ coins | Yes (personal use; paid plans for commercial use) | REST + MCP |
 | [CoinGlass](https://coinglass.com) | Funding rates, OI, liquidations | Limited | REST |
 | [Hyperliquid API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api) | Perps data, order book, funding, OI, user state | Yes (free) | REST + WebSocket |
 | [Hydromancer](https://hydromancer.xyz) | Hyperliquid fills, positions for many wallets, liquidations, L2/L4 order books, historical archive | No (paid plans from $300/mo; Reservoir historical archive is free) | REST + WebSocket |
