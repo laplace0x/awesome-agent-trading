@@ -797,6 +797,37 @@
     "verification": "upstream-documentation"
   },
   {
+    "name": "FlashAlpha MCP",
+    "url": "https://flashalpha.com/docs/mcp",
+    "category": "MCP Servers & Agent Skills",
+    "description": "Official hosted options-analytics MCP: dealer gamma, delta, vanna and charm exposure by strike, gamma flip, 0DTE, volatility surfaces and historical replay; no order execution.",
+    "language": "Hosted",
+    "markets": [
+      "stocks",
+      "options"
+    ],
+    "tags": [
+      "mcp",
+      "options-analytics",
+      "hosted"
+    ],
+    "origin": "official",
+    "license": "Proprietary hosted service; MIT docs repository",
+    "license_source": "https://github.com/FlashAlpha-lab/flashalpha-mcp/blob/main/LICENSE",
+    "notes": "Hosted server at lab.flashalpha.com with OAuth 2.1 or an API key passed on each tool call. The free plan allows 5 requests a day; paid plans add ETF and index symbols, more tools and, on the Alpha plan, historical replay. The MIT license covers the documentation repository, not the server or the data.",
+    "sources": [
+      "https://flashalpha.com/docs/mcp",
+      "https://flashalpha.com/llms.txt",
+      "https://flashalpha.com/pricing",
+      "https://github.com/FlashAlpha-lab/flashalpha-mcp"
+    ],
+    "modes": [
+      "research"
+    ],
+    "last_verified": "2026-12-12",
+    "verification": "upstream-documentation"
+  },
+  {
     "name": "FinRobot",
     "url": "https://github.com/AI4Finance-Foundation/FinRobot",
     "category": "Research & Backtesting",
