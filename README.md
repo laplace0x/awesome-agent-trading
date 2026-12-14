@@ -77,6 +77,7 @@ Trading systems that use [TypeSafe AI's Jev](https://typesafe.ai/blog/introducin
 | [OKX Agent Trade Kit](https://github.com/okx/agent-trade-kit) | Official local MCP + CLI + skills for market data, spot, derivatives, and bots; read-only, demo and live profiles | [MIT](https://github.com/okx/agent-trade-kit/blob/github-main/LICENSE); private tools require API credentials and venue eligibility; demo support varies by module |
 | [Bybit Trading MCP](https://github.com/bybit-exchange/trading-mcp) | Official V5 MCP for market data, orders, positions, accounts, and WebSocket streams; optional testnet | [MIT](https://github.com/bybit-exchange/trading-mcp/blob/main/LICENSE); public market data is keyless; private tools require API credentials; testnet is opt-in |
 | [Binance Official MCP](https://developers.binance.com/en/docs/agent-native/mcp-server/agentic) | Hosted MCP for market data, scoped account queries, and supported trades/transfers inside an Agentic sub-account; documented confirmation before writes | Official hosted service; eligible account, authorization and regional availability; user-funded sub-account; no external withdrawal scope |
+| [Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) | Hosted tools for swap quotes, bridge preparation and destination delivery checks | Official [proprietary service](https://www.bitpont.com/terms/). Public tool discovery is free without a key. Live transfers require wallet authorization and may incur fees. |
 
 ### DEX & On-Chain Trading
 
