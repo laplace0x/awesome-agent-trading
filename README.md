@@ -206,6 +206,7 @@ Research and simulation are distinct from broker execution. Traditional ML/RL an
 | [OpenBB Agent Rita](https://github.com/OpenBB-finance/agent-rita) | Official dashboard-data research copilot with SQL, cited answers, and optional companion MCP; no documented broker execution | [MIT](https://github.com/OpenBB-finance/agent-rita/blob/main/LICENSE); OpenBB Workspace account and LLM provider/local Ollama; data and optional services vary |
 | [Dexter](https://github.com/virattt/dexter) | Financial research, tool use, and evaluation; no trading execution | MIT declared in README; no standalone root license found; data/model services may cost extra |
 | [Lumibot](https://github.com/Lumiwealth/lumibot) | Backtesting, paper trading, and live broker execution; Python runtime | GPL-3.0; broker and data-provider requirements vary |
+| [ProbScout](https://probscout.com/) | Hosted research service for Polymarket and Kalshi; independent GPT and Claude probability estimates, contract rules and cited evidence; no real trade execution | Proprietary hosted service; free market browsing, paid AI research; [terms](https://probscout.com/terms?lang=en) |
 | [AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading) | Experimental LLM-agent lab with backtests, paper workflows, traces, and optional guarded broker execution | Source-available, OpenMDW-1.0; experimental |
 
 ## Data, Wallets & Risk Infrastructure
