@@ -133,6 +133,7 @@ Model Context Protocol servers that provide trading capabilities to AI agents.
 | [Injective MCP Server](https://github.com/InjectiveLabs/mcp-server) | Official Injective server for market and account data, spot and perpetuals trading, transfers, bridging, and EVM calls | MCP |
 | [deBridge Agent Skills](https://github.com/debridge-finance/debridge-skills) | Official cross-chain bridge, swap, transfer, preflight, execution, and monitoring tools | Skills / MCP |
 | [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) | Author-maintained, read-only funding, bank and indicative BTC liquidity research; [persistent sessions and source-status streaming](https://beepboop2025.github.io/financial-evidence-skills/agents/low-latency.md); free anonymous public reads; [MIT](https://github.com/beepboop2025/financial-evidence-skills/blob/main/LICENSE) software, underlying data rights vary; no live quotes or execution | MCP / SDK |
+| [Viper402 MCP](https://github.com/viper402dev/viper402) | Author-maintained MCP server (`npx -y viper402-mcp`) and HTTP API for pre-trade checks by trading agents: Solana token preflight, holder risk and pre-sign transaction simulation, plus Base ERC-20 honeypot, tax, contract-permission, liquidity and holder checks; returns SAFE/CAUTION/BLOCK and never signs; hosted service paid per call ($0.01-$0.04) over x402 in Solana USDC or Base USDC, 15 free calls/day, no API key; source [MIT](https://github.com/viper402dev/viper402/blob/main/LICENSE) | MCP |
 
 <a id="openclaw-trading-skills"></a>
 
