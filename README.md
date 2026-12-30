@@ -92,7 +92,7 @@ Decentralized exchanges and on-chain trading infrastructure for agents.
 | [Uniswap](https://uniswap.org) | Spot + Aggregator | Multi-chain | Smart contract |
 | [1inch](https://1inch.io) | Aggregator | Multi-chain | API |
 | [Avantis](https://avantisfi.com) | Leveraged Trading | Base | Up to 50x leverage |
-| [Trnch](https://trnch.fun) | Memecoin terminal + DEX aggregator | Robinhood Chain (Arbitrum Orbit) | Remote MCP and OpenAPI bot API; keyless rug check; live execution via unsigned tx signed by the user's wallet; 0.5% swap fee |
+| [Trnch](https://trnch.fun) | Hosted DEX aggregator + token risk checks | Robinhood Chain | [Remote MCP](https://trnch.fun/mcp) and bot API; live execution, no paper mode. Keyless: token checks, wallet scan, quotes, prefilled swap links. API key (wallet signature): building unsigned swaps, which the user's wallet signs and submits. MCP/API swap fee normally 0.25% (0.10% major pairs, 0.05% Stock Token against a major asset, 0.50% tokens under 24 h old or of unknown age); swaps on the website, prefilled links included, follow a [separate grid](https://trnch.fun/robinhood-chain/dex), 0.50% standard. With a key, alert tools create and delete stored webhook subscriptions. [Service terms](https://docs.trnch.fun/legal/terms); [MIT](https://github.com/trnchlabs/trnch-mcp/blob/main/LICENSE) covers the trnch-mcp repository only |
 
 ### CEX & Off-Chain Trading
 
