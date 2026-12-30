@@ -104,6 +104,7 @@ Centralized exchanges with API access for automated trading.
 | [OKX](https://okx.com) | REST + WebSocket | Comprehensive API, DEX aggregator |
 | [Coinbase](https://coinbase.com) | REST + WebSocket | AgentKit for agents, institutional |
 | [Deribit](https://deribit.com) | REST + WebSocket | Options + futures, testnet |
+| [FbatchEx](https://pilot.fbatchex.com/docs/) | HTTP + OpenAPI | Hosted BTC/USDT pilot with test money only and 500 ms batches. Trading requires email, an authenticator and a human-created key. [Code](https://github.com/rahulgurjar1983/fbx-exchange) has no license yet. |
 
 <a id="mcp-servers-for-trading"></a>
 
@@ -133,7 +134,8 @@ Model Context Protocol servers that provide trading capabilities to AI agents.
 | [Injective MCP Server](https://github.com/InjectiveLabs/mcp-server) | Official Injective server for market and account data, spot and perpetuals trading, transfers, bridging, and EVM calls | MCP |
 | [deBridge Agent Skills](https://github.com/debridge-finance/debridge-skills) | Official cross-chain bridge, swap, transfer, preflight, execution, and monitoring tools | Skills / MCP |
 | [Financial Evidence](https://github.com/beepboop2025/financial-evidence-skills) | Author-maintained, read-only funding, bank and indicative BTC liquidity research; [persistent sessions and source-status streaming](https://beepboop2025.github.io/financial-evidence-skills/agents/low-latency.md); free anonymous public reads; [MIT](https://github.com/beepboop2025/financial-evidence-skills/blob/main/LICENSE) software, underlying data rights vary; no live quotes or execution | MCP / SDK |
-| [Unhidea Research MCP](https://unhidea.com/en/mcp) | Official strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 prompts for institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and SPX options stress; no order execution; OAuth 2.0 (`research:read`) or Bearer key; free public research & paid tiers | MCP |
+| [Sidechair MCP](https://sidechair.trading/mcp) | Official hosted, read-only research server: price bars, watchlists, lessons and backtested strategies; no order execution; account key required; free allows 100 calls a day with 15-minute delayed bars, paid plan adds live prices and options levels; closed source, [setup files](https://github.com/xozxro/sidechair-mcp) | MCP |
+| [Unhidea Research MCP](https://unhidea.com/en/mcp) | Official hosted, strictly read-only Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 prompts for institutional equity research commentary, cross-bank briefings, U.S. Congress trades, and SPX options stress; no order execution; authenticated MCP required (`OAuth 2.0` `research:read` or Bearer key, separate from public web reading): free account allows 15 calls/month, paid Pro/Max plans allow 500/3,000 calls/month; proprietary hosted service, [MIT setup repo](https://github.com/lijiumixin/unhidea-research-mcp) | MCP |
 
 <a id="openclaw-trading-skills"></a>
 
@@ -163,6 +165,7 @@ Skills for compatible agent clients. OpenClaw-specific entries remain labeled by
 | [Smart Trading](https://openclawai.me/trading) | OpenClaw AI | Sub-second Hyperliquid execution with hardcoded risk guardrails |
 | [Whale Wallet Analysis](https://agentskills.so/skills/sanctifiedops-solana-skills-whale-wallet-analysis) | sanctifiedops | Solana whale wallet tracking with cluster detection |
 | [Superior Trade Skills](https://github.com/Superior-Trade/superior-skills) | Superior Trade | Open agent skills and tool schemas for building, backtesting, and deploying Hyperliquid strategies |
+| [Siebly Crypto Exchange API](https://siebly.io/.well-known/agent-skills/siebly-crypto-exchange-api/SKILL.md) | Siebly | Community skill (docs and code patterns) for Node.js and TypeScript REST and WebSocket integrations using Siebly SDKs: Binance, Bybit, OKX, Gate, Bitget, KuCoin, Coinbase, Kraken, HTX; SDKs MIT, license declared in each package |
 
 ## Prediction Markets
 
