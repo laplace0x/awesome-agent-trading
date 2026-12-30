@@ -5,8 +5,17 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "Open-source AI agent platform with skill system, cron jobs, and multi-channel output.",
     "language": "Node.js",
-    "markets": ["crypto", "defi", "tradfi"],
-    "tags": ["ai-agent", "agent-framework", "skills", "automation"]
+    "markets": [
+      "crypto",
+      "defi",
+      "tradfi"
+    ],
+    "tags": [
+      "ai-agent",
+      "agent-framework",
+      "skills",
+      "automation"
+    ]
   },
   {
     "name": "TradingAgents",
@@ -14,16 +23,30 @@
     "category": "Research & Backtesting",
     "description": "Multi-agent financial research framework with parallel analysts, point-in-time backtests, a non-interactive CLI, and HTML reports.",
     "language": "Python",
-    "markets": ["stocks", "tradfi"],
-    "tags": ["multi-agent", "llm", "stock-analysis", "portfolio-management"],
-    "modes": ["research", "backtest"],
+    "markets": [
+      "stocks",
+      "tradfi"
+    ],
+    "tags": [
+      "multi-agent",
+      "llm",
+      "stock-analysis",
+      "portfolio-management"
+    ],
+    "modes": [
+      "research",
+      "backtest"
+    ],
     "origin": "community",
     "license": "Apache-2.0",
     "license_source": "https://github.com/TauricResearch/TradingAgents/blob/main/LICENSE",
     "notes": "Reviewed against v0.6.0 documentation. Requires LLM/provider access and applicable market-data credentials; costs vary by provider. Research decisions and backtests do not imply broker execution or independently verified returns.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/TauricResearch/TradingAgents", "https://github.com/TauricResearch/TradingAgents/blob/main/CHANGELOG.md"]
+    "sources": [
+      "https://github.com/TauricResearch/TradingAgents",
+      "https://github.com/TauricResearch/TradingAgents/blob/main/CHANGELOG.md"
+    ]
   },
   {
     "name": "AI-Trader",
@@ -31,8 +54,16 @@
     "category": "Trading Agents",
     "description": "Agent trading platform with experiments and paper-trading workflows.",
     "language": "Python",
-    "markets": ["stocks", "tradfi", "crypto"],
-    "tags": ["ai-trading", "agent-native", "automation"]
+    "markets": [
+      "stocks",
+      "tradfi",
+      "crypto"
+    ],
+    "tags": [
+      "ai-trading",
+      "agent-native",
+      "automation"
+    ]
   },
   {
     "name": "Vibe-Trading",
@@ -40,8 +71,17 @@
     "category": "Trading Agents",
     "description": "Personal trading agent with persistent memory, self-evolving skills, and context compression.",
     "language": "Python",
-    "markets": ["stocks", "crypto", "tradfi"],
-    "tags": ["personal-agent", "memory", "self-evolving", "llm"]
+    "markets": [
+      "stocks",
+      "crypto",
+      "tradfi"
+    ],
+    "tags": [
+      "personal-agent",
+      "memory",
+      "self-evolving",
+      "llm"
+    ]
   },
   {
     "name": "OpenAlice",
@@ -49,8 +89,19 @@
     "category": "Trading Agents",
     "description": "AI trading agent covering equities, crypto, commodities, forex, and macro from research to execution and position management.",
     "language": "TypeScript",
-    "markets": ["stocks", "crypto", "commodities", "forex", "macro"],
-    "tags": ["ai-trading-agent", "research", "execution", "position-management"]
+    "markets": [
+      "stocks",
+      "crypto",
+      "commodities",
+      "forex",
+      "macro"
+    ],
+    "tags": [
+      "ai-trading-agent",
+      "research",
+      "execution",
+      "position-management"
+    ]
   },
   {
     "name": "QuantDinger",
@@ -58,16 +109,32 @@
     "category": "Jev Trading",
     "description": "AI quantitative trading platform with an optional Jev pre-trade decision gate, backtesting, live trading, market data, and multi-agent research.",
     "language": "Python",
-    "markets": ["crypto", "stocks", "forex"],
-    "tags": ["jev", "quant-trading", "backtesting", "live-trading", "multi-agent"],
-    "modes": ["backtest", "paper", "live"],
+    "markets": [
+      "crypto",
+      "stocks",
+      "forex"
+    ],
+    "tags": [
+      "jev",
+      "quant-trading",
+      "backtesting",
+      "live-trading",
+      "multi-agent"
+    ],
+    "modes": [
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "Apache-2.0",
     "license_source": "https://github.com/OpenByteInc/QuantDinger/blob/main/LICENSE",
     "notes": "Jev is an optional pre-trade gate. Review fallback behavior and keep paper mode enabled until provider and risk settings are verified.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/OpenByteInc/QuantDinger"]
+    "sources": [
+      "https://github.com/OpenByteInc/QuantDinger"
+    ]
   },
   {
     "name": "CloddsBot",
@@ -75,8 +142,19 @@
     "category": "Trading Agents",
     "description": "Self-hosted AI trading agent across Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, and EVM chains.",
     "language": "TypeScript",
-    "markets": ["prediction-markets", "crypto", "defi", "cex"],
-    "tags": ["self-hosted", "polymarket", "kalshi", "hyperliquid", "binance"]
+    "markets": [
+      "prediction-markets",
+      "crypto",
+      "defi",
+      "cex"
+    ],
+    "tags": [
+      "self-hosted",
+      "polymarket",
+      "kalshi",
+      "hyperliquid",
+      "binance"
+    ]
   },
   {
     "name": "Hummingbot",
@@ -84,8 +162,16 @@
     "category": "Research & Backtesting",
     "description": "Open-source crypto market making and trading bot framework.",
     "language": "Python",
-    "markets": ["crypto", "cex", "defi"],
-    "tags": ["market-making", "trading-bot", "crypto"]
+    "markets": [
+      "crypto",
+      "cex",
+      "defi"
+    ],
+    "tags": [
+      "market-making",
+      "trading-bot",
+      "crypto"
+    ]
   },
   {
     "name": "Freqtrade",
@@ -93,8 +179,15 @@
     "category": "Research & Backtesting",
     "description": "Open-source crypto trading bot with strategy optimization.",
     "language": "Python",
-    "markets": ["crypto", "cex"],
-    "tags": ["trading-bot", "strategy-optimization", "backtesting"]
+    "markets": [
+      "crypto",
+      "cex"
+    ],
+    "tags": [
+      "trading-bot",
+      "strategy-optimization",
+      "backtesting"
+    ]
   },
   {
     "name": "FinRL-X",
@@ -102,16 +195,32 @@
     "category": "Research & Backtesting",
     "description": "AI-native quantitative research and trading infrastructure from the FinRL team.",
     "language": "Python",
-    "markets": ["crypto", "tradfi", "stocks"],
-    "tags": ["quant-research", "automated-trading", "reinforcement-learning", "finance"],
-    "modes": ["research", "backtest", "paper", "live"],
+    "markets": [
+      "crypto",
+      "tradfi",
+      "stocks"
+    ],
+    "tags": [
+      "quant-research",
+      "automated-trading",
+      "reinforcement-learning",
+      "finance"
+    ],
+    "modes": [
+      "research",
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "Apache-2.0",
     "license_source": "https://github.com/AI4Finance-Foundation/FinRL-Trading/blob/main/LICENSE",
     "notes": "The FinRL team recommends this newer project to new users; execution and data-provider requirements vary by workflow.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/AI4Finance-Foundation/FinRL-Trading"]
+    "sources": [
+      "https://github.com/AI4Finance-Foundation/FinRL-Trading"
+    ]
   },
   {
     "name": "Hyperliquid Trading",
@@ -119,8 +228,17 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Secure Hyperliquid perpetuals trading skill via gateway API with risk enforcement.",
     "language": null,
-    "markets": ["crypto", "perpetuals", "hyperliquid"],
-    "tags": ["openclaw", "hyperliquid", "perps", "risk-management"]
+    "markets": [
+      "crypto",
+      "perpetuals",
+      "hyperliquid"
+    ],
+    "tags": [
+      "openclaw",
+      "hyperliquid",
+      "perps",
+      "risk-management"
+    ]
   },
   {
     "name": "perp-cli",
@@ -128,8 +246,17 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Multi-DEX perpetuals CLI and MCP server for Hyperliquid, Pacifica, and Lighter.",
     "language": null,
-    "markets": ["crypto", "perpetuals", "defi"],
-    "tags": ["mcp", "cli", "hyperliquid", "perps"]
+    "markets": [
+      "crypto",
+      "perpetuals",
+      "defi"
+    ],
+    "tags": [
+      "mcp",
+      "cli",
+      "hyperliquid",
+      "perps"
+    ]
   },
   {
     "name": "Polymarket",
@@ -137,8 +264,14 @@
     "category": "Prediction Markets",
     "description": "Prediction market platform on Polygon with CLOB API access.",
     "language": null,
-    "markets": ["prediction-markets"],
-    "tags": ["polymarket", "clob", "polygon"]
+    "markets": [
+      "prediction-markets"
+    ],
+    "tags": [
+      "polymarket",
+      "clob",
+      "polygon"
+    ]
   },
   {
     "name": "Kalshi",
@@ -146,8 +279,14 @@
     "category": "Prediction Markets",
     "description": "Regulated US prediction market with API access.",
     "language": null,
-    "markets": ["prediction-markets"],
-    "tags": ["kalshi", "regulated", "api"]
+    "markets": [
+      "prediction-markets"
+    ],
+    "tags": [
+      "kalshi",
+      "regulated",
+      "api"
+    ]
   },
   {
     "name": "Kalshi Trading Bot CLI",
@@ -155,8 +294,16 @@
     "category": "Prediction Markets",
     "description": "AI-native Kalshi trading CLI with probability estimates, order book edge, Kelly sizing, and risk gates.",
     "language": "TypeScript",
-    "markets": ["prediction-markets", "kalshi"],
-    "tags": ["cli", "kelly-sizing", "risk-gates", "ai-trading"]
+    "markets": [
+      "prediction-markets",
+      "kalshi"
+    ],
+    "tags": [
+      "cli",
+      "kelly-sizing",
+      "risk-gates",
+      "ai-trading"
+    ]
   },
   {
     "name": "hyperliquid-mcp",
@@ -164,8 +311,17 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Hyperliquid MCP server for orders, positions, market data, bracket orders, and agent mode.",
     "language": null,
-    "markets": ["crypto", "hyperliquid", "perpetuals"],
-    "tags": ["mcp", "model-context-protocol", "hyperliquid", "orders"]
+    "markets": [
+      "crypto",
+      "hyperliquid",
+      "perpetuals"
+    ],
+    "tags": [
+      "mcp",
+      "model-context-protocol",
+      "hyperliquid",
+      "orders"
+    ]
   },
   {
     "name": "CoinGecko MCP",
@@ -173,8 +329,15 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Official CoinGecko MCP server for cryptocurrency price and market data.",
     "language": null,
-    "markets": ["crypto"],
-    "tags": ["mcp", "market-data", "coingecko", "prices"]
+    "markets": [
+      "crypto"
+    ],
+    "tags": [
+      "mcp",
+      "market-data",
+      "coingecko",
+      "prices"
+    ]
   },
   {
     "name": "Binance MCP",
@@ -182,8 +345,15 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Community MCP adapter for Binance exchange API access; separate from Binance official hosted MCP.",
     "language": null,
-    "markets": ["crypto", "cex"],
-    "tags": ["mcp", "binance", "trading-api"]
+    "markets": [
+      "crypto",
+      "cex"
+    ],
+    "tags": [
+      "mcp",
+      "binance",
+      "trading-api"
+    ]
   },
   {
     "name": "polymarket-mcp-server",
@@ -191,8 +361,16 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Polymarket MCP server with trading, market discovery, monitoring, and safety tools.",
     "language": "Python",
-    "markets": ["prediction-markets", "polymarket"],
-    "tags": ["mcp", "polymarket", "market-discovery", "safety"]
+    "markets": [
+      "prediction-markets",
+      "polymarket"
+    ],
+    "tags": [
+      "mcp",
+      "polymarket",
+      "market-discovery",
+      "safety"
+    ]
   },
   {
     "name": "fintool",
@@ -200,8 +378,18 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Rust CLI tools for agentic trading across Hyperliquid, Binance, Coinbase, OKX, Polymarket, and market intelligence.",
     "language": "Rust",
-    "markets": ["crypto", "stocks", "commodities", "prediction-markets"],
-    "tags": ["cli", "mcp", "market-intelligence", "agentic-trading"]
+    "markets": [
+      "crypto",
+      "stocks",
+      "commodities",
+      "prediction-markets"
+    ],
+    "tags": [
+      "cli",
+      "mcp",
+      "market-intelligence",
+      "agentic-trading"
+    ]
   },
   {
     "name": "TradeMemory Protocol",
@@ -209,8 +397,17 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Decision audit trail and persistent memory for AI trading agents with outcome-weighted recall and MCP tools.",
     "language": "Python",
-    "markets": ["crypto", "tradfi", "prediction-markets"],
-    "tags": ["mcp", "memory", "audit-trail", "risk-management"]
+    "markets": [
+      "crypto",
+      "tradfi",
+      "prediction-markets"
+    ],
+    "tags": [
+      "mcp",
+      "memory",
+      "audit-trail",
+      "risk-management"
+    ]
   },
   {
     "name": "Simmer SDK",
@@ -218,8 +415,15 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Prediction market harness for AI agents with skills, MCP server, and Python SDK.",
     "language": "Python",
-    "markets": ["prediction-markets"],
-    "tags": ["mcp", "sdk", "prediction-market", "agent-harness"]
+    "markets": [
+      "prediction-markets"
+    ],
+    "tags": [
+      "mcp",
+      "sdk",
+      "prediction-market",
+      "agent-harness"
+    ]
   },
   {
     "name": "Hyperliquid API",
@@ -227,8 +431,17 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "Perpetuals market data, order book, funding, open interest, and user state APIs.",
     "language": null,
-    "markets": ["crypto", "hyperliquid", "perpetuals"],
-    "tags": ["market-data", "rest-api", "websocket", "perps"]
+    "markets": [
+      "crypto",
+      "hyperliquid",
+      "perpetuals"
+    ],
+    "tags": [
+      "market-data",
+      "rest-api",
+      "websocket",
+      "perps"
+    ]
   },
   {
     "name": "DeFiLlama",
@@ -236,8 +449,16 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "DeFi TVL, protocol revenue, and yield data.",
     "language": null,
-    "markets": ["crypto", "defi"],
-    "tags": ["market-data", "defi", "tvl", "yield"]
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "market-data",
+      "defi",
+      "tvl",
+      "yield"
+    ]
   },
   {
     "name": "ERC-8004",
@@ -245,8 +466,16 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "On-chain agent identity and verifiable reputation standard.",
     "language": null,
-    "markets": ["crypto", "defi"],
-    "tags": ["agent-identity", "reputation", "on-chain", "trust"]
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "agent-identity",
+      "reputation",
+      "on-chain",
+      "trust"
+    ]
   },
   {
     "name": "x402",
@@ -254,8 +483,16 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "HTTP micropayments protocol for pay-per-query signal APIs and agent commerce.",
     "language": null,
-    "markets": ["crypto", "agent-commerce"],
-    "tags": ["payments", "micropayments", "agent-commerce", "signals"]
+    "markets": [
+      "crypto",
+      "agent-commerce"
+    ],
+    "tags": [
+      "payments",
+      "micropayments",
+      "agent-commerce",
+      "signals"
+    ]
   },
   {
     "name": "Alpaca MCP Server",
@@ -263,16 +500,29 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official MCP server for stock, ETF, crypto, and options tools; paper trading by default with an explicit live setting.",
     "language": "Python",
-    "markets": ["us-equities", "options", "crypto"],
-    "tags": ["mcp", "broker", "official"],
-    "modes": ["paper", "live"],
+    "markets": [
+      "us-equities",
+      "options",
+      "crypto"
+    ],
+    "tags": [
+      "mcp",
+      "broker",
+      "official"
+    ],
+    "modes": [
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/alpacahq/alpaca-mcp-server/blob/main/LICENSE",
     "notes": "Requires an eligible Alpaca account and API credentials; market data entitlements vary.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/alpacahq/alpaca-mcp-server"]
+    "sources": [
+      "https://github.com/alpacahq/alpaca-mcp-server"
+    ]
   },
   {
     "name": "Alpaca Skills",
@@ -280,16 +530,30 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Official agent skills for backtesting, paper trading, and Broker API order, reconciliation, and account workflows.",
     "language": "Python",
-    "markets": ["us-equities", "options", "crypto"],
-    "tags": ["skills", "broker", "official"],
-    "modes": ["backtest", "paper", "live"],
+    "markets": [
+      "us-equities",
+      "options",
+      "crypto"
+    ],
+    "tags": [
+      "skills",
+      "broker",
+      "official"
+    ],
+    "modes": [
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": "Apache-2.0",
     "license_source": "https://github.com/alpacahq/alpaca-skills/blob/main/LICENSE",
     "notes": "Individual skills have different credential and account requirements; not limited to OpenClaw.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/alpacahq/alpaca-skills"]
+    "sources": [
+      "https://github.com/alpacahq/alpaca-skills"
+    ]
   },
   {
     "name": "Robinhood Agentic Trading",
@@ -297,16 +561,28 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official hosted MCP integration for portfolio research and order execution in a dedicated Agentic account.",
     "language": null,
-    "markets": ["us-equities"],
-    "tags": ["mcp", "broker", "hosted", "official"],
-    "modes": ["research", "live"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "mcp",
+      "broker",
+      "hosted",
+      "official"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Hosted service, not an open-source server. Eligibility and supported products depend on the account; read access extends beyond the tradable Agentic account.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://robinhood.com/us/en/support/articles/agentic-trading-overview/"]
+    "sources": [
+      "https://robinhood.com/us/en/support/articles/agentic-trading-overview/"
+    ]
   },
   {
     "name": "OpenTrade",
@@ -314,16 +590,26 @@
     "category": "Trading Agents",
     "description": "macOS trading app for coding agents using Robinhood MCP, with order approvals, monitors, and schedules.",
     "language": "TypeScript",
-    "markets": ["us-equities"],
-    "tags": ["agent-runtime", "robinhood", "source-available"],
-    "modes": ["live"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "agent-runtime",
+      "robinhood",
+      "source-available"
+    ],
+    "modes": [
+      "live"
+    ],
     "origin": "community",
     "license": "Elastic-2.0",
     "license_source": "https://github.com/OpenTradeOSS/OpenTrade/blob/main/LICENSE",
     "notes": "Source-available under Elastic License 2.0, not an open-source license; requires an eligible Robinhood account.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/OpenTradeOSS/OpenTrade"]
+    "sources": [
+      "https://github.com/OpenTradeOSS/OpenTrade"
+    ]
   },
   {
     "name": "FriesTrader",
@@ -331,16 +617,27 @@
     "category": "Trading Agents",
     "description": "Experimental Robinhood MCP trading template with separate research and execution phases, dry-run defaults, and Python risk calculations.",
     "language": "Python",
-    "markets": ["us-equities"],
-    "tags": ["experimental", "robinhood", "risk-controls"],
-    "modes": ["dry-run", "live"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "experimental",
+      "robinhood",
+      "risk-controls"
+    ],
+    "modes": [
+      "dry-run",
+      "live"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/YizhiSong/FriesTrader/blob/main/LICENSE",
     "notes": "Live deployment is an author claim, not independently verified here; documented constraints are not a security audit.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/YizhiSong/FriesTrader"]
+    "sources": [
+      "https://github.com/YizhiSong/FriesTrader"
+    ]
   },
   {
     "name": "Polymarket CLI",
@@ -348,16 +645,27 @@
     "category": "Prediction Markets",
     "description": "Official experimental Rust CLI for market discovery, JSON output, orders, positions, and on-chain operations.",
     "language": "Rust",
-    "markets": ["prediction-markets"],
-    "tags": ["cli", "official", "experimental"],
-    "modes": ["research", "live"],
+    "markets": [
+      "prediction-markets"
+    ],
+    "tags": [
+      "cli",
+      "official",
+      "experimental"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/Polymarket/polymarket-cli/blob/main/Cargo.toml",
     "notes": "MIT is declared in Cargo.toml; no standalone root license file was found. Trading requires wallet credentials and venue eligibility.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/Polymarket/polymarket-cli"]
+    "sources": [
+      "https://github.com/Polymarket/polymarket-cli"
+    ]
   },
   {
     "name": "Coinbase AgentKit",
@@ -365,16 +673,27 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "Wallet and on-chain action toolkit for agents; execution infrastructure rather than a trading strategy.",
     "language": "TypeScript",
-    "markets": ["crypto", "defi"],
-    "tags": ["wallet", "sdk", "official"],
-    "modes": ["live"],
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "wallet",
+      "sdk",
+      "official"
+    ],
+    "modes": [
+      "live"
+    ],
     "origin": "official",
     "license": "Apache-2.0",
     "license_source": "https://github.com/coinbase/agentkit/blob/main/LICENSE.md",
     "notes": "Chain, wallet, and action support depends on the selected integration.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/coinbase/agentkit"]
+    "sources": [
+      "https://github.com/coinbase/agentkit"
+    ]
   },
   {
     "name": "Dexter",
@@ -382,16 +701,26 @@
     "category": "Research & Backtesting",
     "description": "Financial research agent with task planning, market-data tools, self-checks, and question-answer evaluation.",
     "language": "TypeScript",
-    "markets": ["us-equities"],
-    "tags": ["research", "financial-data", "evals"],
-    "modes": ["research"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "research",
+      "financial-data",
+      "evals"
+    ],
+    "modes": [
+      "research"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/virattt/dexter#-license",
     "notes": "README declares MIT; no standalone root license file was found. Research tool, not an order-execution system; data/model services may cost extra.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/virattt/dexter"]
+    "sources": [
+      "https://github.com/virattt/dexter"
+    ]
   },
   {
     "name": "Lumibot",
@@ -399,16 +728,32 @@
     "category": "Research & Backtesting",
     "description": "Python strategy and AI-agent runtime connecting historical backtests, paper trading, and broker execution.",
     "language": "Python",
-    "markets": ["us-equities", "options", "crypto", "futures", "forex"],
-    "tags": ["backtesting", "broker", "runtime"],
-    "modes": ["backtest", "paper", "live"],
+    "markets": [
+      "us-equities",
+      "options",
+      "crypto",
+      "futures",
+      "forex"
+    ],
+    "tags": [
+      "backtesting",
+      "broker",
+      "runtime"
+    ],
+    "modes": [
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "GPL-3.0",
     "license_source": "https://github.com/Lumiwealth/lumibot/blob/master/LICENSE",
     "notes": "Supported assets, data access, and execution modes depend on the broker and data provider.",
     "last_verified": "2026-09-12",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/Lumiwealth/lumibot"]
+    "sources": [
+      "https://github.com/Lumiwealth/lumibot"
+    ]
   },
   {
     "name": "AI Hedge Fund",
@@ -416,16 +761,29 @@
     "category": "Jev Trading",
     "description": "Multi-agent stock research and backtesting system with an optional Jev provider for structured investment judgments.",
     "language": "Python",
-    "markets": ["us-equities"],
-    "tags": ["jev", "multi-agent", "stock-analysis", "portfolio", "experimental"],
-    "modes": ["research", "backtest"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "jev",
+      "multi-agent",
+      "stock-analysis",
+      "portfolio",
+      "experimental"
+    ],
+    "modes": [
+      "research",
+      "backtest"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/virattt/ai-hedge-fund/blob/main/LICENSE",
     "notes": "The shipped application does not execute live trades. Jev is optional and requires a TypeSafe API key; some data and model providers require paid access.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/virattt/ai-hedge-fund"]
+    "sources": [
+      "https://github.com/virattt/ai-hedge-fund"
+    ]
   },
   {
     "name": "Interactive Brokers MCP",
@@ -433,16 +791,31 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official hosted MCP tools for account, portfolio, risk, market data, and trade instructions with user review before submission.",
     "language": null,
-    "markets": ["us-equities", "options", "futures", "forex"],
-    "tags": ["mcp", "broker", "hosted", "official"],
-    "modes": ["research", "live"],
+    "markets": [
+      "us-equities",
+      "options",
+      "futures",
+      "forex"
+    ],
+    "tags": [
+      "mcp",
+      "broker",
+      "hosted",
+      "official"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Hosted service, not an open-source server. Requires an eligible IBKR account; availability and supported products vary by region.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://brokerage.ibkr.com/en/trading/ai-integrations.php"]
+    "sources": [
+      "https://brokerage.ibkr.com/en/trading/ai-integrations.php"
+    ]
   },
   {
     "name": "QuantConnect MCP & Agents",
@@ -450,16 +823,34 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official MCP service for creating projects, running backtests and optimizations, and deploying trading algorithms.",
     "language": null,
-    "markets": ["us-equities", "options", "crypto", "futures", "forex"],
-    "tags": ["mcp", "quant-platform", "broker-integrations", "official"],
-    "modes": ["research", "backtest", "paper", "live"],
+    "markets": [
+      "us-equities",
+      "options",
+      "crypto",
+      "futures",
+      "forex"
+    ],
+    "tags": [
+      "mcp",
+      "quant-platform",
+      "broker-integrations",
+      "official"
+    ],
+    "modes": [
+      "research",
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Official hosted service. Remote MCP access, datasets, broker connections, and live deployment requirements vary by plan.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://www.quantconnect.com/docs/v2/ai-assistance/mcp-server"]
+    "sources": [
+      "https://www.quantconnect.com/docs/v2/ai-assistance/mcp-server"
+    ]
   },
   {
     "name": "Injective MCP Server",
@@ -467,16 +858,32 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Official Injective MCP server for market and account data, spot and perpetuals trading, transfers, bridging, and EVM calls.",
     "language": "TypeScript",
-    "markets": ["crypto", "defi", "perpetuals"],
-    "tags": ["mcp", "injective", "spot", "perpetuals", "official"],
-    "modes": ["research", "live"],
+    "markets": [
+      "crypto",
+      "defi",
+      "perpetuals"
+    ],
+    "tags": [
+      "mcp",
+      "injective",
+      "spot",
+      "perpetuals",
+      "official"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Local wallet and live transaction tools require careful credential handling. No license was identified in repository metadata during review.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/InjectiveLabs/mcp-server", "https://injective.com/blog/introducing-the-injective-mcp-server"]
+    "sources": [
+      "https://github.com/InjectiveLabs/mcp-server",
+      "https://injective.com/blog/introducing-the-injective-mcp-server"
+    ]
   },
   {
     "name": "deBridge Agent Skills",
@@ -484,16 +891,31 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Official cross-chain agent skills and MCP tools for bridge, swap, transfer, preflight, execution, and monitoring workflows.",
     "language": "TypeScript",
-    "markets": ["crypto", "defi"],
-    "tags": ["skills", "mcp", "cross-chain", "bridge", "official"],
-    "modes": ["research", "live"],
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "skills",
+      "mcp",
+      "cross-chain",
+      "bridge",
+      "official"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/debridge-finance/debridge-skills/blob/main/LICENSE",
     "notes": "Live swaps and transfers require wallet signatures, sufficient balances, and supported source and destination chains.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/debridge-finance/debridge-skills", "https://agents.debridge.com/"]
+    "sources": [
+      "https://github.com/debridge-finance/debridge-skills",
+      "https://agents.debridge.com/"
+    ]
   },
   {
     "name": "PolyBot",
@@ -501,16 +923,30 @@
     "category": "Prediction Markets",
     "description": "Self-hosted multi-venue prediction-market agent with a unified API and MCP tools.",
     "language": "Python",
-    "markets": ["prediction-markets", "crypto"],
-    "tags": ["mcp", "polymarket", "kalshi", "opinion", "risk-controls"],
-    "modes": ["paper", "live"],
+    "markets": [
+      "prediction-markets",
+      "crypto"
+    ],
+    "tags": [
+      "mcp",
+      "polymarket",
+      "kalshi",
+      "opinion",
+      "risk-controls"
+    ],
+    "modes": [
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/cryptuon/polybot/blob/main/LICENSE",
     "notes": "Supports Polymarket, Kalshi, Opinion, and Binance. Paper and shadow modes are the defaults; live actions require approval and configured venue credentials.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/cryptuon/polybot"]
+    "sources": [
+      "https://github.com/cryptuon/polybot"
+    ]
   },
   {
     "name": "RD-Agent",
@@ -518,16 +954,29 @@
     "category": "Research & Backtesting",
     "description": "Automated research and development framework with a Qlib-based quantitative research workflow.",
     "language": "Python",
-    "markets": ["stocks", "tradfi"],
-    "tags": ["research-agent", "qlib", "factor-research", "model-development"],
-    "modes": ["research", "backtest"],
+    "markets": [
+      "stocks",
+      "tradfi"
+    ],
+    "tags": [
+      "research-agent",
+      "qlib",
+      "factor-research",
+      "model-development"
+    ],
+    "modes": [
+      "research",
+      "backtest"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/microsoft/RD-Agent/blob/main/LICENSE",
     "notes": "Research automation rather than a broker execution integration; data and model requirements depend on the selected scenario.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/microsoft/RD-Agent"]
+    "sources": [
+      "https://github.com/microsoft/RD-Agent"
+    ]
   },
   {
     "name": "AgenticTrading",
@@ -535,16 +984,31 @@
     "category": "Research & Backtesting",
     "description": "Experimental lab for LLM trading agents with backtests, paper workflows, traces, evaluation, and optional guarded broker execution.",
     "language": "Python",
-    "markets": ["us-equities"],
-    "tags": ["experimental", "llm-agent", "backtesting", "evaluation", "risk-controls"],
-    "modes": ["research", "backtest", "paper", "live"],
+    "markets": [
+      "us-equities"
+    ],
+    "tags": [
+      "experimental",
+      "llm-agent",
+      "backtesting",
+      "evaluation",
+      "risk-controls"
+    ],
+    "modes": [
+      "research",
+      "backtest",
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "OpenMDW-1.0",
     "license_source": "https://github.com/Open-Finance-Lab/AgenticTrading/blob/main/LICENSE",
     "notes": "Source-available under a non-standard license and experimental. Optional live Robinhood execution is disabled by default and requires explicit configuration.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/Open-Finance-Lab/AgenticTrading"]
+    "sources": [
+      "https://github.com/Open-Finance-Lab/AgenticTrading"
+    ]
   },
   {
     "name": "Binance Agentic Wallet",
@@ -552,16 +1016,30 @@
     "category": "Data, Wallets & Risk Infrastructure",
     "description": "Official MPC-based agent wallet with scoped permissions, daily limits, high-risk confirmations, and auditable activity.",
     "language": null,
-    "markets": ["crypto", "defi", "prediction-markets"],
-    "tags": ["wallet", "mpc", "skills", "risk-controls", "official"],
-    "modes": ["live"],
+    "markets": [
+      "crypto",
+      "defi",
+      "prediction-markets"
+    ],
+    "tags": [
+      "wallet",
+      "mpc",
+      "skills",
+      "risk-controls",
+      "official"
+    ],
+    "modes": [
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Hosted product used through Binance Agent Skills. Supported actions, assets, chains, and availability depend on the account and product terms.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://developers.binance.com/en/docs/products/agentic-wallet/welcome"]
+    "sources": [
+      "https://developers.binance.com/en/docs/products/agentic-wallet/welcome"
+    ]
   },
   {
     "name": "jev-trader",
@@ -569,16 +1047,30 @@
     "category": "Jev Trading",
     "description": "Jev market-making experiment that chooses a buy or sell quote from the Kuru MON-USDC order book on each Monad block.",
     "language": "TypeScript",
-    "markets": ["crypto", "defi"],
-    "tags": ["jev", "market-making", "monad", "kuru", "experimental"],
-    "modes": ["dry-run", "live"],
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "jev",
+      "market-making",
+      "monad",
+      "kuru",
+      "experimental"
+    ],
+    "modes": [
+      "dry-run",
+      "live"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/jarrodwatts/jev-trader/blob/main/LICENSE",
     "notes": "Defaults to a mock model and dry-run simulated fills. Jev requires a TypeSafe API key; live orders require a private key and carry execution and smart-contract risk.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/jarrodwatts/jev-trader"]
+    "sources": [
+      "https://github.com/jarrodwatts/jev-trader"
+    ]
   },
   {
     "name": "jev-trade",
@@ -586,16 +1078,30 @@
     "category": "Jev Trading",
     "description": "Hyperliquid trading experiment where Jev chooses buy, sell, or hold for isolated crypto asset sleeves.",
     "language": "TypeScript",
-    "markets": ["crypto", "hyperliquid", "perpetuals"],
-    "tags": ["jev", "hyperliquid", "perpetuals", "experimental"],
-    "modes": ["dry-run", "live"],
+    "markets": [
+      "crypto",
+      "hyperliquid",
+      "perpetuals"
+    ],
+    "tags": [
+      "jev",
+      "hyperliquid",
+      "perpetuals",
+      "experimental"
+    ],
+    "modes": [
+      "dry-run",
+      "live"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/aowang-ai/jev-trade/blob/main/LICENSE",
     "notes": "Defaults to a mock model and dry-run simulation. Testnet or mainnet orders require wallet keys; start with dry-run and testnet modes.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/aowang-ai/jev-trade"]
+    "sources": [
+      "https://github.com/aowang-ai/jev-trade"
+    ]
   },
   {
     "name": "Jev Trades",
@@ -603,16 +1109,30 @@
     "category": "Jev Trading",
     "description": "Jev-powered crypto dashboard combining live market data, multi-timeframe indicators, portfolio decisions, and deterministic risk rules.",
     "language": "Python",
-    "markets": ["crypto", "cex"],
-    "tags": ["jev", "paper-trading", "bybit", "risk-controls", "experimental"],
-    "modes": ["paper", "live"],
+    "markets": [
+      "crypto",
+      "cex"
+    ],
+    "tags": [
+      "jev",
+      "paper-trading",
+      "bybit",
+      "risk-controls",
+      "experimental"
+    ],
+    "modes": [
+      "paper",
+      "live"
+    ],
     "origin": "community",
     "license": "Apache-2.0",
     "license_source": "https://github.com/zadescoxp/Jev-Trades/blob/master/LICENSE",
     "notes": "Paper trading is the default. Optional Bybit testnet or live execution requires explicit configuration; application code controls sizing and TP/SL behavior.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/zadescoxp/Jev-Trades"]
+    "sources": [
+      "https://github.com/zadescoxp/Jev-Trades"
+    ]
   },
   {
     "name": "Jev A-Share Trader",
@@ -620,16 +1140,28 @@
     "category": "Jev Trading",
     "description": "Jev-powered technical-analysis workspace for China A-shares with market scans and evidence-linked Buy, Hold, or Sell assessments.",
     "language": "Python",
-    "markets": ["stocks"],
-    "tags": ["jev", "china-a-shares", "technical-analysis", "research", "experimental"],
-    "modes": ["research"],
+    "markets": [
+      "stocks"
+    ],
+    "tags": [
+      "jev",
+      "china-a-shares",
+      "technical-analysis",
+      "research",
+      "experimental"
+    ],
+    "modes": [
+      "research"
+    ],
     "origin": "community",
     "license": "MIT",
     "license_source": "https://github.com/Eric-Zhou-0302/jev-A-share-trader/blob/main/LICENSE",
     "notes": "Research workspace using AKShare or Tushare data; it does not connect to a broker or place orders.",
     "last_verified": "2026-09-27",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/Eric-Zhou-0302/jev-A-share-trader"]
+    "sources": [
+      "https://github.com/Eric-Zhou-0302/jev-A-share-trader"
+    ]
   },
   {
     "name": "CCXT MCP",
@@ -637,16 +1169,30 @@
     "category": "MCP Servers & Agent Skills",
     "description": "Official CCXT MCP server for multi-exchange market data, account queries, and explicitly enabled sandbox/demo or live orders.",
     "language": "TypeScript",
-    "markets": ["crypto", "cex", "prediction-markets"],
-    "tags": ["mcp", "ccxt", "multi-exchange"],
-    "modes": ["research", "paper", "live"],
+    "markets": [
+      "crypto",
+      "cex",
+      "prediction-markets"
+    ],
+    "tags": [
+      "mcp",
+      "ccxt",
+      "multi-exchange"
+    ],
+    "modes": [
+      "research",
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/ccxt/ccxt/blob/master/LICENSE.txt",
     "notes": "Public market data needs no credentials. Account access requires venue credentials; trading, fund transfers, and raw writes are separate opt-in tiers. Live orders require trading: live and an explicit maxOrderValue choice. Sandbox/demo support varies by venue. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/ccxt/ccxt/wiki/MCP"]
+    "sources": [
+      "https://github.com/ccxt/ccxt/wiki/MCP"
+    ]
   },
   {
     "name": "OKX Agent Trade Kit",
@@ -654,16 +1200,33 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official local MCP, CLI, and skills for OKX market data, spot, perpetuals, futures, options, and trading bots; demo and live profiles.",
     "language": "TypeScript",
-    "markets": ["crypto", "cex", "options", "futures"],
-    "tags": ["mcp", "cli", "skills", "okx"],
-    "modes": ["research", "paper", "live"],
+    "markets": [
+      "crypto",
+      "cex",
+      "options",
+      "futures"
+    ],
+    "tags": [
+      "mcp",
+      "cli",
+      "skills",
+      "okx"
+    ],
+    "modes": [
+      "research",
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/okx/agent-trade-kit/blob/github-main/LICENSE",
     "notes": "Public market tools need no credentials. Private tools require OKX API key, secret, and passphrase with appropriate permissions and venue eligibility. Read-only and module filters are available. Demo support varies by module; grid bots are not supported in demo. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/okx/agent-trade-kit/blob/github-main/README.md", "https://github.com/okx/agent-trade-kit/blob/github-main/docs/configuration.md"]
+    "sources": [
+      "https://github.com/okx/agent-trade-kit/blob/github-main/README.md",
+      "https://github.com/okx/agent-trade-kit/blob/github-main/docs/configuration.md"
+    ]
   },
   {
     "name": "Bybit Trading MCP",
@@ -671,16 +1234,29 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official Bybit V5 MCP server for market data, orders, positions, account operations, and WebSocket streams; optional testnet.",
     "language": "TypeScript",
-    "markets": ["crypto", "cex"],
-    "tags": ["mcp", "bybit", "websocket"],
-    "modes": ["research", "paper", "live"],
+    "markets": [
+      "crypto",
+      "cex"
+    ],
+    "tags": [
+      "mcp",
+      "bybit",
+      "websocket"
+    ],
+    "modes": [
+      "research",
+      "paper",
+      "live"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/bybit-exchange/trading-mcp/blob/main/LICENSE",
     "notes": "Public market tools need no API key. Private tools require a Bybit account and API credentials with selected permissions. Testnet requires separate credentials and BYBIT_TESTNET=true; it is not the default. Testnet is represented as paper mode here. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/bybit-exchange/trading-mcp/blob/main/README.md"]
+    "sources": [
+      "https://github.com/bybit-exchange/trading-mcp/blob/main/README.md"
+    ]
   },
   {
     "name": "Alpaca CLI",
@@ -688,16 +1264,31 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official agent-oriented CLI for Alpaca trading, account management, and market data; JSON output and paper trading by default.",
     "language": "Go",
-    "markets": ["stocks", "crypto", "options"],
-    "tags": ["cli", "alpaca", "experimental"],
-    "modes": ["research", "paper", "dry-run", "live"],
+    "markets": [
+      "stocks",
+      "crypto",
+      "options"
+    ],
+    "tags": [
+      "cli",
+      "alpaca",
+      "experimental"
+    ],
+    "modes": [
+      "research",
+      "paper",
+      "dry-run",
+      "live"
+    ],
     "origin": "official",
     "license": "Apache-2.0",
     "license_source": "https://github.com/alpacahq/cli/blob/main/LICENSE",
     "notes": "Alpha Preview: commands and output may change. Requires Alpaca account/authentication and relevant data entitlements. OAuth is paper-only; live execution requires API keys and explicit opt-in. Order dry-run previews do not submit orders or simulate fills. Commands execute without interactive confirmation. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/alpacahq/cli/blob/main/README.md"]
+    "sources": [
+      "https://github.com/alpacahq/cli/blob/main/README.md"
+    ]
   },
   {
     "name": "OpenBB Agent Rita",
@@ -705,16 +1296,30 @@
     "category": "Research & Backtesting",
     "description": "Official OpenBB financial research copilot for dashboard data, in-process SQL, cited answers, and dashboard editing; optional companion MCP.",
     "language": "TypeScript",
-    "markets": ["stocks", "crypto", "macro", "tradfi"],
-    "tags": ["ai-agent", "research", "openbb", "mcp"],
-    "modes": ["research"],
+    "markets": [
+      "stocks",
+      "crypto",
+      "macro",
+      "tradfi"
+    ],
+    "tags": [
+      "ai-agent",
+      "research",
+      "openbb",
+      "mcp"
+    ],
+    "modes": [
+      "research"
+    ],
     "origin": "official",
     "license": "MIT",
     "license_source": "https://github.com/OpenBB-finance/agent-rita/blob/main/LICENSE",
     "notes": "Requires an OpenBB Workspace account and an LLM provider key or local Ollama. Data access depends on connected widgets/providers. Optional companion MCP features have separate service/key requirements. This is a research copilot; broker execution is not documented. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://github.com/OpenBB-finance/agent-rita/blob/main/README.md"]
+    "sources": [
+      "https://github.com/OpenBB-finance/agent-rita/blob/main/README.md"
+    ]
   },
   {
     "name": "Binance Official MCP",
@@ -722,16 +1327,30 @@
     "category": "Broker & Exchange Integrations",
     "description": "Official hosted MCP for public market data, scoped account queries, and supported orders/transfers within a dedicated Agentic sub-account.",
     "language": null,
-    "markets": ["crypto", "cex", "futures"],
-    "tags": ["mcp", "binance", "hosted"],
-    "modes": ["research", "live"],
+    "markets": [
+      "crypto",
+      "cex",
+      "futures"
+    ],
+    "tags": [
+      "mcp",
+      "binance",
+      "hosted"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
     "origin": "official",
     "license": null,
     "license_source": null,
     "notes": "Hosted service; no code license is implied. Private access requires authorization, an eligible Binance account, and regional/product availability. Users manually fund an isolated Agentic sub-account. The documentation requires confirmation before writes; no external withdrawal scope is provided. Trading fees and venue requirements apply. Documentation review only.",
     "last_verified": "2026-10-11",
     "verification": "upstream-documentation",
-    "sources": ["https://developers.binance.com/en/docs/agent-native/mcp-server/agentic", "https://www.binance.com/en/support/announcement/detail/07d45cdd3831498f8a4ff339031a8480"]
+    "sources": [
+      "https://developers.binance.com/en/docs/agent-native/mcp-server/agentic",
+      "https://www.binance.com/en/support/announcement/detail/07d45cdd3831498f8a4ff339031a8480"
+    ]
   },
   {
     "name": "Massive MCP",
@@ -857,5 +1476,41 @@
     ],
     "last_verified": "2026-10-23",
     "verification": "upstream-documentation"
+  },
+  {
+    "name": "MarsEdge MCP",
+    "url": "https://github.com/akgod/marsedge-mcp",
+    "category": "MCP Servers & Agent Skills",
+    "description": "Free keyless Streamable HTTP MCP, OpenAPI 3.0.3 server, and Agent Skill for 1-second cross-exchange perpetual futures spread baselines, 8h funding-carry APR, funding-trap flags, and 4-leg PnL dry-run simulations across 15 CEX and Perp DEX venues.",
+    "language": "TypeScript",
+    "markets": [
+      "crypto",
+      "defi",
+      "perpetuals",
+      "us-equities",
+      "polymarket",
+      "kalshi"
+    ],
+    "tags": [
+      "mcp",
+      "skills",
+      "api",
+      "arbitrage",
+      "funding-rates"
+    ],
+    "modes": [
+      "research"
+    ],
+    "origin": "official",
+    "license": "MIT",
+    "license_source": "https://github.com/akgod/marsedge-mcp/blob/main/LICENSE",
+    "notes": "Hosted Streamable HTTP MCP (https://marsedge.vip/mcp) and REST OpenAPI 3.0.3 endpoints (https://marsedge.vip/openapi.json) are strictly read-only and require no account or API key; no hosted order execution. MIT license covers the open-source TypeScript MCP server and skill definitions; underlying exchange market data remains subject to venue terms.",
+    "last_verified": "2026-12-30",
+    "verification": "upstream-documentation",
+    "sources": [
+      "https://github.com/akgod/marsedge-mcp",
+      "https://marsedge.vip/en/spread/mcp/",
+      "https://marsedge.vip/openapi.json"
+    ]
   }
 ]
