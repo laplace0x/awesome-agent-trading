@@ -1476,5 +1476,41 @@
     ],
     "last_verified": "2026-10-23",
     "verification": "upstream-documentation"
+  },
+  {
+    "name": "MarsEdge MCP",
+    "url": "https://github.com/akgod/marsedge-mcp",
+    "category": "MCP Servers & Agent Skills",
+    "description": "Free keyless Streamable HTTP MCP, OpenAPI 3.0.3 server, and Agent Skill for 1-second cross-exchange perpetual futures spread baselines, 8h funding-carry APR, funding-trap flags, and 4-leg PnL dry-run simulations across 15 CEX and Perp DEX venues.",
+    "language": "TypeScript",
+    "markets": [
+      "crypto",
+      "defi",
+      "perpetuals",
+      "us-equities",
+      "polymarket",
+      "kalshi"
+    ],
+    "tags": [
+      "mcp",
+      "skills",
+      "api",
+      "arbitrage",
+      "funding-rates"
+    ],
+    "modes": [
+      "research"
+    ],
+    "origin": "official",
+    "license": "MIT",
+    "license_source": "https://github.com/akgod/marsedge-mcp/blob/main/LICENSE",
+    "notes": "Hosted Streamable HTTP MCP (https://marsedge.vip/mcp) and REST OpenAPI 3.0.3 endpoints (https://marsedge.vip/openapi.json) are strictly read-only and require no account or API key; no hosted order execution. MIT license covers the open-source TypeScript MCP server and skill definitions; underlying exchange market data remains subject to venue terms.",
+    "last_verified": "2026-12-30",
+    "verification": "upstream-documentation",
+    "sources": [
+      "https://github.com/akgod/marsedge-mcp",
+      "https://marsedge.vip/en/spread/mcp/",
+      "https://marsedge.vip/openapi.json"
+    ]
   }
 ]
