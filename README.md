@@ -104,6 +104,7 @@ Centralized exchanges with API access for automated trading.
 | [OKX](https://okx.com) | REST + WebSocket | Comprehensive API, DEX aggregator |
 | [Coinbase](https://coinbase.com) | REST + WebSocket | AgentKit for agents, institutional |
 | [Deribit](https://deribit.com) | REST + WebSocket | Options + futures, testnet |
+| [FbatchEx](https://pilot.fbatchex.com/docs/) | HTTP + OpenAPI | Hosted BTC/USDT pilot with test money only and 500 ms batches. Trading requires email, an authenticator and a human-created key. [Code](https://github.com/rahulgurjar1983/fbx-exchange) has no license yet. |
 
 <a id="mcp-servers-for-trading"></a>
 
