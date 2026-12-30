@@ -216,6 +216,7 @@ Research and simulation are distinct from broker execution. Traditional ML/RL an
 | [Dexter](https://github.com/virattt/dexter) | Financial research, tool use, and evaluation; no trading execution | MIT declared in README; no standalone root license found; data/model services may cost extra |
 | [Lumibot](https://github.com/Lumiwealth/lumibot) | Backtesting, paper trading, and live broker execution; Python runtime | GPL-3.0; broker and data-provider requirements vary |
 | [AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading) | Experimental LLM-agent lab with backtests, paper workflows, traces, and optional guarded broker execution | Source-available, OpenMDW-1.0; experimental |
+| [0xArchive Backtest](https://github.com/0xArchiveIO/0xarchive-quant) | Rust backtest engine and agent skill for Hyperliquid perps; research, backtest and paper trading, no live trading; [queue replay example](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/examples/hyperliquid-queue-replay) | [MIT](https://github.com/0xArchiveIO/0xarchive-quant/blob/main/LICENSE); needs a 0xArchive API key. Free plan: rolling 30 days, without today's data (UTC) once an account is over 30 days old; longer history is paid. |
 
 ## Data, Wallets & Risk Infrastructure
 
