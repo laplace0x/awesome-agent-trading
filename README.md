@@ -210,6 +210,7 @@ Research and simulation are distinct from broker execution. Traditional ML/RL an
 | [Dexter](https://github.com/virattt/dexter) | Financial research, tool use, and evaluation; no trading execution | MIT declared in README; no standalone root license found; data/model services may cost extra |
 | [Lumibot](https://github.com/Lumiwealth/lumibot) | Backtesting, paper trading, and live broker execution; Python runtime | GPL-3.0; broker and data-provider requirements vary |
 | [AgenticTrading](https://github.com/Open-Finance-Lab/AgenticTrading) | Experimental LLM-agent lab with backtests, paper workflows, traces, and optional guarded broker execution | Source-available, OpenMDW-1.0; experimental |
+| [NeuPortal forecast experiment](https://neuportal.ai/experiment) | Public forecast ledger: AI probabilities on Polymarket questions, each timestamped in Bitcoin via OpenTimestamps before resolution and Brier-scored against the market price; forecasts only, no order execution or trading results | Hosted, free to view, no account; timestamp proofs [CC-BY-4.0](https://github.com/neuportalai-ui/experiment-proofs); forecasting pipeline closed-source; scores not independently verified |
 
 ## Data, Wallets & Risk Infrastructure
 
