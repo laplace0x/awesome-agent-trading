@@ -23,7 +23,7 @@
 Jev is TypeSafe AI's first public System One model. It returns typed probabilistic decisions rather than free-form trading instructions. Listed implementations use it for bounded choices such as buy/sell/hold, quote direction, technical assessments, or pre-trade gates. The surrounding application remains responsible for market data, arithmetic, sizing, risk limits, credentials, and order execution.
 
 The directory currently compares jev-trader, jev-trade, Jev Trades, Jev A-Share Trader, AI Hedge Fund, and QuantDinger. Dedicated projects default to dry-run, paper, or research modes where documented. No listing establishes profitable performance.
-- Broker & Exchange Integrations: official broker and quant-platform MCP services, including Alpaca MCP/CLI, Interactive Brokers, QuantConnect, Robinhood, OKX Agent Trade Kit, Bybit Trading MCP, and Binance official hosted MCP.
+- Broker & Exchange Integrations: official broker and quant-platform MCP services, including Alpaca MCP/CLI, Interactive Brokers, QuantConnect, Robinhood, OKX Agent Trade Kit, Bybit Trading MCP, and Binance official hosted MCP. The DEX section covers on-chain swap routing, including Bitpont Swap.
 - MCP Servers & Agent Skills: tool integrations and skills for supported clients, including official Massive and Alpha Vantage research-data MCPs, CCXT MCP, Injective, deBridge, and OpenClaw.
 - Prediction Markets: Polymarket, Kalshi, multi-venue agents, CLIs, SDKs, and simulation tools.
 - Research & Backtesting: financial research agents including TradingAgents, FinRobot and OpenBB Agent Rita; the early-alpha Nautilus Agents policy SDK; automated quantitative R&D, strategy engines, and backtest/paper/live runtimes.
@@ -41,6 +41,7 @@ The directory currently compares jev-trader, jev-trade, Jev Trades, Jev A-Share 
 - OKX Agent Trade Kit: https://github.com/okx/agent-trade-kit
 - Bybit Trading MCP: https://github.com/bybit-exchange/trading-mcp
 - Binance Official MCP: https://developers.binance.com/en/docs/agent-native/mcp-server/agentic
+- Bitpont Swap: https://www.bitpont.com/swap/
 - OpenBB Agent Rita: https://github.com/OpenBB-finance/agent-rita
 - Alpaca Skills: https://github.com/alpacahq/alpaca-skills
 - Robinhood Agentic Trading: https://robinhood.com/us/en/support/articles/agentic-trading-overview/

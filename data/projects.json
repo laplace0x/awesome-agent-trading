@@ -857,5 +857,45 @@
     ],
     "last_verified": "2026-10-23",
     "verification": "upstream-documentation"
+  },
+  {
+    "name": "Bitpont Swap",
+    "url": "https://www.bitpont.com/swap/",
+    "category": "Broker & Exchange Integrations",
+    "description": "Hosted DEX routing for Solana and EVM spot swaps. Agents can compare USDC quotes, minimum outputs and fees via the API or MCP before a wallet signs.",
+    "language": null,
+    "markets": [
+      "crypto",
+      "defi"
+    ],
+    "tags": [
+      "dex",
+      "on-chain",
+      "swaps",
+      "usdc",
+      "solana",
+      "evm",
+      "api",
+      "mcp",
+      "hosted"
+    ],
+    "modes": [
+      "research",
+      "live"
+    ],
+    "origin": "official",
+    "license": null,
+    "license_source": null,
+    "notes": "LiMiT operates the hosted service. Some quotes need a wallet address or connection. Live swaps require wallet authorization and signing. Bitpont charges 0.40% on Jupiter spot swaps and no interface fee on 1inch routes. Provider fees, liquidity costs and network charges can still apply. Documentation review only.",
+    "last_verified": "2026-12-31",
+    "verification": "upstream-documentation",
+    "sources": [
+      "https://www.bitpont.com/swap/",
+      "https://www.bitpont.com/developers/swap-networks/",
+      "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "https://www.bitpont.com/help/ai-agents/wallet-signing-and-order-recovery/",
+      "https://www.bitpont.com/fees/",
+      "https://www.bitpont.com/terms/"
+    ]
   }
 ]
