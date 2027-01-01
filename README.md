@@ -226,6 +226,8 @@ Research and simulation are distinct from broker execution. Traditional ML/RL an
 
 [Binance Agentic Wallet](https://developers.binance.com/en/docs/products/agentic-wallet/welcome) is an official MPC-based agent wallet with scoped permissions, daily limits, high-risk confirmations, and auditable activity. It supports swaps, limit orders, transfers, and prediction-market actions through Binance Agent Skills.
 
+[TxGuard](https://github.com/idioma/txguard) is a community-built hosted service that simulates unsigned EVM and Solana transactions and checks tokens and addresses before an agent signs. It returns ALLOW, WARN or BLOCK decisions for live pre-signing checks and never holds funds or broadcasts transactions ([MIT](https://github.com/idioma/txguard/blob/main/LICENSE)). Basic checks are free without an account; detailed reports cost 0.005–0.05 USDC on Base via x402 ([docs](https://txguard.aiutino-sfida.workers.dev/docs)).
+
 ### General agent runtimes
 
 [OpenClaw](https://github.com/openclaw/openclaw) and [ElizaOS](https://github.com/elizaOS/eliza) can host agent workflows; trading capabilities depend on installed integrations.
